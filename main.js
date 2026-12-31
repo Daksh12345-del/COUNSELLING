@@ -389,7 +389,7 @@ async function initSlots() {
   const days = [];
   for(let i=1; i<=7; i++) {
     const d = new Date(today); d.setDate(today.getDate()+i);
-    const iso = d.toISOString().slice(0,10);
+    const iso = d.toLocaleDateString('en-CA');
     const label = d.toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'});
     days.push({label, iso});
   }
