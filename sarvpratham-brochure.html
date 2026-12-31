@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sarvpratham Brochure</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#13213F;--gold:#E2B551;--paper:#fff;--ink:#22283A;--mist:#EEF1F8}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:'Plus Jakarta Sans',Arial,sans-serif;color:var(--ink);background:#dfe3ec;line-height:1.6}
+.sheet{max-width:820px;margin:0 auto;background:var(--paper)}
+h1,h2,.price{font-family:Fraunces,Georgia,serif}
+section{padding:48px clamp(20px,6vw,56px)}
+.cover{background:var(--navy);color:#fff;padding-bottom:64px}
+.brand{display:flex;align-items:center;gap:14px;font-weight:600}.brand img{width:64px;height:64px;border-radius:50%}
+h1{font-size:clamp(38px,8vw,68px);line-height:1.05;margin:56px 0 20px;max-width:11em}
+.cover p{max-width:32em;color:#cbd3e8}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:36px;border-top:2px solid var(--gold);padding-top:20px}.facts b{display:block;font-size:30px;color:var(--gold)}
+h2{font-size:30px;color:var(--navy);margin-bottom:24px;line-height:1.2}
+.route{list-style:none;counter-reset:s}
+.route li{counter-increment:s;position:relative;padding:0 0 26px 64px;break-inside:avoid}
+.route li:before{content:counter(s);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:800;display:grid;place-items:center}
+.route li:not(:last-child):after{content:"";position:absolute;left:19px;top:44px;bottom:4px;border-left:2px dashed var(--navy)}
+.route b{display:block;color:var(--navy);font-size:18px}
+.mist{background:var(--mist)}
+dl div{display:flex;flex-wrap:wrap;gap:6px 24px;padding:14px 0;border-bottom:1px solid #cfd5e6}dt{font-weight:800;width:170px;color:var(--navy)}dd{flex:1;min-width:220px}
+table{width:100%;border-collapse:collapse}td{padding:18px 8px;border-bottom:1px solid #d8ddea;vertical-align:top}tr.top{background:#FBF1D9}.price{font-size:26px;color:var(--navy);white-space:nowrap;text-align:right}
+.end{background:var(--navy);color:#fff}.end h2{color:var(--gold)}.end a{color:#fff}.phone{font-size:38px;font-weight:800}
+button{position:fixed;right:16px;bottom:16px;background:var(--gold);border:0;border-radius:30px;padding:14px 22px;font:800 14px 'Plus Jakarta Sans',Arial;cursor:pointer}
+@media print{button{display:none}body{background:#fff}.cover,.end{break-inside:avoid}.page{break-before:page}@page{margin:0}}
+</style></head><body><div class="sheet">
+<section class="cover"><div class="brand"><img src="logo.png" alt="">Sarvpratham Education Consultants</div>
+<h1>Get into your dream college, without confusion</h1><p>One-to-one admission counselling for students and parents, in New Delhi and online.</p>
+<div class="facts"><div><b>20+</b>years of experience</div><div><b>500+</b>students placed</div><div><b>50+</b>partner colleges</div><div><b>98%</b>satisfaction</div></div></section>
+<section><h2>Your route from confusion to a confirmed seat</h2><ol class="route">
+<li><b>We meet</b>Your marks, interests, budget and preferred city.</li>
+<li><b>We shortlist</b>15–30 realistic and aspirational colleges.</li>
+<li><b>We fill forms together</b>Choice filling, locking and common mistakes.</li>
+<li><b>We track deadlines</b>Counselling dates and documents.</li>
+<li><b>You get admitted</b>We stay until your seat is confirmed.</li></ol></section>
+<section class="mist page"><h2>What do you want to study?</h2><dl>
+<div><dt>Engineering and IT</dt><dd>B.Tech, M.Tech, BCA, MCA</dd></div><div><dt>Management</dt><dd>BBA, MBA</dd></div><div><dt>Law and media</dt><dd>BA LLB, LLM, BJMC, MJMC</dd></div><div><dt>Education</dt><dd>B.Ed, M.Ed</dd></div><div><dt>Hotel management</dt><dd>BHM, MHM</dd></div><div><dt>Confidence skills</dt><dd>Personality development</dd></div></dl></section>
+<section><h2>Choose your support</h2><table>
+<tr><td><b>Basic</b><br>One 60-minute session, up to 15 colleges, one form review, rank analysis, document checklist</td><td class="price">₹2,999</td></tr>
+<tr class="top"><td><b>Advanced (most popular)</b><br>3 sessions, up to 30 colleges, live form filling, exam roadmap, parents’ session, priority WhatsApp</td><td class="price">₹6,499</td></tr>
+<tr><td><b>Complete</b><br>Unlimited sessions for a year, all streams, personality coaching, mock interviews, dedicated counsellor</td><td class="price">₹11,999</td></tr></table><p>Prices include GST.</p></section>
+<section class="end"><h2>Your first consultation is free</h2><div class="phone">9540000270</div><p>Call or WhatsApp<br><!--email_off--><a href="mailto:edu.sarvprathampaath@gmail.com">edu.sarvprathampaath@gmail.com</a><!--/email_off--><br>sarvprathameduconsultants.com</p></section>
+</div><button onclick="window.print()">Save as PDF</button></body></html>
